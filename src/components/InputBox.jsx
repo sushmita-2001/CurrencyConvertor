@@ -47,7 +47,7 @@ function InputBox({
           disabled={currencyDisable}
         >
           {currencyOptions.map((currency) => (
-          // for perfomance in loops key should be passed(remeber the key in loops in react)
+          // for perfom loop -> key should be passed(remeber the key in loops in react)
             <option key={currency} value={currency}>
               {currency}
             </option>
